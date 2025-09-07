@@ -1,0 +1,4 @@
+name: Flood
+version: 1.0
+main: com.example.Flood
+api-version: 1.20
